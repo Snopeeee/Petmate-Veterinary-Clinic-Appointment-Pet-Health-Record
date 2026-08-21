@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "PetMate Veterinary Clinic",
+    "slug": "petmate-veterinary-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#E7F6F2"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.petmate.veterinaryclinic"
+    },
+    "android": {
+      "package": "com.petmate.veterinaryclinic",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#E7F6F2"
+      }
+    }
+  }
+}
